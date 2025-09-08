@@ -1,0 +1,1 @@
+<h2>Chat</h2><div class='chat-box'><div *ngFor='let m of messages'><strong>{{m.role}}:</strong> {{m.text}}</div></div><input [(ngModel)]='userInput' placeholder='Type your question...' /><button (click)='sendMessage()'>Send</button>

@@ -1,0 +1,1 @@
+<nav><button (click)="view='upload'">Upload</button> <button (click)="view='chat'">Chat</button></nav><div [ngSwitch]="view"><app-upload *ngSwitchCase="'upload'"></app-upload><app-chat *ngSwitchCase="'chat'"></app-chat></div>

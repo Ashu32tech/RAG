@@ -1,0 +1,5 @@
+com\example\rag\Application.class
+com\example\rag\service\ChatService.class
+com\example\rag\controller\ChatController.class
+com\example\rag\LlmClient.class
+com\example\rag\controller\UploadController.class
